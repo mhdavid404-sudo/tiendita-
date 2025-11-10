@@ -1,0 +1,104 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #e8e8e8;
+    margin: 0;
+    padding: 0;
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+    margin-top: 20px;
+    font-weight: normal;
+}
+
+/* BARRA SUPERIOR */
+.header {
+    background: #5c8dbc;
+    padding: 10px;
+    color: white;
+    text-align: center;
+    font-size: 20px;
+}
+
+/* FORMULARIOS */
+form {
+    width: 350px;
+    background: white;
+    padding: 15px;
+    margin: 30px auto;
+    border: 1px solid #ccc;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="password"] {
+    width: 95%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 12px;
+    border: 1px solid #aaa;
+    font-size: 14px;
+}
+
+/* BOTÓN */
+input[type="submit"] {
+    width: 100%;
+    background: #5c8dbc;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+input[type="submit"]:hover {
+    background: #486f94;
+}
+
+/* TABLA */
+table {
+    margin: auto;
+    border-collapse: collapse;
+    width: 80%;
+    background: white;
+    border: 1px solid #ccc;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+    font-size: 14px;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background: #5c8dbc;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #f3f3f3;
+}
+
+/* ENLACES */
+a {
+    text-decoration: underline;
+    color: #336699;
+    font-weight: normal;
+}
+
+a:hover {
+    color: #234a70;
+}
+
+/* NAV MENU */
+.nav {
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+
+.nav a {
+    margin: 0 10px;
+}
